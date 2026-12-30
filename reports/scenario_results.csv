@@ -1,0 +1,9 @@
+scenario,expected,actual,passed,score,threshold,detail
+Normal çalışma,Normal,Normal,True,0.1756147331922239,1.0998139230614796,
+Aşırı sıcaklık,Anomali,Anomali,True,6.3802997644240556,1.0998139230614796,
+Yüksek titreşim,Anomali,Anomali,True,9.160198246897826,1.0998139230614796,
+Negatif motor devri,Hata,Hata,True,,1.0998139230614796,Motor_RPM: negatif değer geçersiz.
+Eksik sensör bilgisi,Hata,Hata,True,,1.0998139230614796,Eksik sensör bilgisi: Pressure
+Sayısal alana metin,Hata,Hata,True,,1.0998139230614796,Current: sayısal değer gerekli.
+Tüm sensörler sıfır,Hata,Hata,True,,1.0998139230614796,Tüm sensör değerleri sıfır olamaz.
+"Aynı sensörler, farklı bakım/arşiv",Aynı,Aynı,True,0.1756147331922239,1.0998139230614796,"M-001: Normal, skor=0.175614733192; M-002: Normal, skor=0.175614733192"

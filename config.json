@@ -1,0 +1,22 @@
+{
+  "selected_model": "Huber",
+  "selection_rule": "minimum mean validation reconstruction MSE",
+  "features": [
+    "Temperature",
+    "Vibration",
+    "Pressure",
+    "Motor_RPM",
+    "Current",
+    "Working_Hours"
+  ],
+  "score_method": "MSE",
+  "score_space": "standardized sensors",
+  "threshold": 1.0998139230614796,
+  "threshold_percentile": 95,
+  "decision": "score > threshold",
+  "seed": 42,
+  "epochs": 20,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "huber_delta": 1.0
+}

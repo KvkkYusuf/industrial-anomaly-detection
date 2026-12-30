@@ -1,0 +1,11 @@
+{
+  "model": "Huber",
+  "test_samples": 450,
+  "all_labels_match": true,
+  "max_abs_reconstruction_diff": 0.0,
+  "max_abs_score_diff": 0.0,
+  "single_predictions_checked": 10,
+  "scaler_values_identical": true,
+  "threshold_identical": true,
+  "training_repeated": false
+}

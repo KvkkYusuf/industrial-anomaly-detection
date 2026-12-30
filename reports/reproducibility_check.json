@@ -1,0 +1,27 @@
+{
+  "environment": "Temiz, bağımsız Linux Python 3.12 ortamı; son kaynak sürümü",
+  "seed": 42,
+  "metric_match_excluding_wall_clock_time": true,
+  "byte_identical_files": {
+    "factory_dataset.csv": true,
+    "reports/split_manifest.csv": true,
+    "reports/training_history.csv": true,
+    "reports/validation_scores.csv": true,
+    "reports/test_predictions.csv": true,
+    "reports/fault_detection.csv": true,
+    "reports/reload_predictions.csv": true,
+    "reports/scenario_results.csv": true,
+    "config.json": true
+  },
+  "max_numeric_metrics_difference": 0.0,
+  "original_training_seconds": {
+    "MSE": 6.32841041399999,
+    "MAE": 6.055355184999996,
+    "Huber": 6.664267440000003
+  },
+  "reproduction_training_seconds": {
+    "MSE": 4.902164219999975,
+    "MAE": 6.84655867500004,
+    "Huber": 7.040358158999993
+  }
+}

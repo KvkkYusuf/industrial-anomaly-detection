@@ -1,0 +1,16 @@
+model,Maintenance_Note,detected,total,recall
+Huber,Aşırı akım,18,30,0.6
+Huber,Aşırı sıcaklık,30,30,1.0
+Huber,Yüksek basınç,29,30,0.9666666666666667
+Huber,Yüksek motor devri,29,30,0.9666666666666667
+Huber,Yüksek titreşim,30,30,1.0
+MAE,Aşırı akım,3,30,0.1
+MAE,Aşırı sıcaklık,29,30,0.9666666666666667
+MAE,Yüksek basınç,6,30,0.2
+MAE,Yüksek motor devri,30,30,1.0
+MAE,Yüksek titreşim,30,30,1.0
+MSE,Aşırı akım,23,30,0.7666666666666667
+MSE,Aşırı sıcaklık,30,30,1.0
+MSE,Yüksek basınç,29,30,0.9666666666666667
+MSE,Yüksek motor devri,29,30,0.9666666666666667
+MSE,Yüksek titreşim,30,30,1.0
